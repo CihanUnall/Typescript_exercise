@@ -1,62 +1,51 @@
+### TypeScript auf Deutsch
 
-```markdown
-### TypeScript Übung / TypeScript Alıştırması
+    - Was ist TypeScript?
+    - Installation
+    - Grundlegende Typen
+    - Verwendung von any
+    - Union-Typen
+    - Literal-Typen
+    - Objekt
+    - Array
+    - Verwendung von interface und type
+    - Optionale Typen
+    - Funktion
+    - Generische Typen – Typen erweitern
+    - Partial, Required, ReadOnly, Pick, Omit
 
-## 🇩🇪 TypeScript auf Deutsch
+### Typescript
 
-### Was ist TypeScript?
+    1- Typescript Nedir?
+    2- Kurulum
+    3- Temel Tipler
+    4- Any Kullanımı
 
-TypeScript ist eine von Microsoft entwickelte Programmiersprache, die auf JavaScript basiert und statische Typisierung bietet.
+    5- Union Types
+    6- Literal Types
+    7- Object
+    8- Array
 
-### Installation
+    9-Interface ve Type Kullanımı
+    10- Optional Types
+    11- Function
 
-```bash
-npm create vite@latest
-# Wähle: React + TypeScript
-npm install
-```
+    12- Generic Types - Extending Types
+    13- Partial , Required, ReadOnly , Pick , Omit
 
-### Grundlegende Typen
 
-- Verwendung von `any`
-- Union-Typen
-- Literal-Typen
-- Objekt
-- Array
-- Verwendung von `interface` und `type`
-- Optionale Typen
-- Funktion
-- Generische Typen – Typen erweitern
-- `Partial`, `Required`, `ReadOnly`, `Pick`, `Omit`
+##### İnstall 
 
----
+     npm create vite@latest
 
-## 🇹🇷 TypeScript
+     React
+     Typescript
 
-### 1. TypeScript Nedir?
+     npm install
 
-TypeScript, JavaScript'e statik tip sistemi ekleyen bir programlama dilidir.
+##### Grundlegende Typen
 
-### 2. Kurulum
+     string , number , boolean, null , object
 
-```bash
-npm create vite@latest
-# Seçenekler: React + TypeScript
-npm install
-```
 
-### 3. Temel Tipler
 
-- Any Kullanımı
-- Union Types
-- Literal Types
-- Object
-- Array
-- Interface ve Type Kullanımı
-- Optional Types
-- Function
-- Generic Types - Extending Types
-- Partial, Required, ReadOnly, Pick, Omit
-```
-
----
