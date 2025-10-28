@@ -1,5 +1,5 @@
 
-import React from 'react'
+
 
 function Typescript() {
 let message: string = "Hello, TypeScript!"
